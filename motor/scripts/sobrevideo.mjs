@@ -40,7 +40,7 @@ if (conVoz) {
   const ini = (l) => w.find((x) => x.l === l).s / TEMPO + RETRASO;
   nombre = {...cfg.nombre, t: ini(0)};
   bloques = cfg.bloques.map((b, i) => ({...b, t: ini(i + 1)}));
-  if (cfg.diseno?.palabras) palabras = w.map((x) => ({w: x.w, l: x.l, t0: x.s / TEMPO + RETRASO, t1: x.e / TEMPO + RETRASO}));
+  if (cfg.diseno?.palabras) palabras = w.map((x) => ({w: cfg.claves?.some((k) => x.w.includes(k)) ? '*' + x.w + '*' : x.w, l: x.l, t0: x.s / TEMPO + RETRASO, t1: x.e / TEMPO + RETRASO}));
   duracion = w[w.length - 1].e / TEMPO + RETRASO + 1.8 + (cfg.cola || 0); // «cola»: segundos extra de imagen y música tras la voz
 }
 const lento = Math.max(1, duracion / cfg.corte); // ralentiza el vídeo si la voz dura más que el vídeo

@@ -71,11 +71,11 @@ export const SobreVideo: React.FC<SobreVideoProps> = ({video, duracion, nombre, 
         const idx = palabras.findIndex((p) => s >= p.t0 && s < p.t1 + 0.18);
         const p = idx >= 0 ? palabras[idx] : null;
         if (!p) return null;
-        const e = interpolate(s, [p.t0, p.t0 + 0.16], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+        const e = interpolate(s, [p.t0, p.t0 + 0.12], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
         const clave = p.w.includes('*');
         const txt = p.w.replace(/\*/g, '');
         return (
-          <div dir="rtl" style={{position: 'absolute', left: 30, right: 30, top: diseno?.nombreTop ?? 840, textAlign: 'center', fontFamily: cairo, fontWeight: 900, fontSize: txt.length > 7 ? 118 : 138, lineHeight: 1.25, color: clave ? C.oro : '#ffffff', transform: `scale(${0.72 + 0.28 * e})`, opacity: e * sale, textShadow: '0 6px 0 rgba(0,0,0,0.85), 0 10px 34px rgba(0,0,0,0.9), 0 0 12px rgba(0,0,0,0.8)', WebkitTextStroke: '3px rgba(0,0,0,0.55)'}}>
+          <div dir="rtl" style={{position: 'absolute', left: 30, right: 30, top: diseno?.nombreTop ?? 840, textAlign: 'center', fontFamily: cairo, fontWeight: 900, fontSize: txt.length > 7 ? 118 : 138, lineHeight: 1.25, color: clave ? C.oro : '#ffffff', transform: `scale(${0.55 + 0.45 * e + Math.sin(e * Math.PI) * 0.16}) rotate(${(1 - e) * -3}deg)`, opacity: Math.min(1, e * 1.6) * sale, textShadow: '0 6px 0 rgba(0,0,0,0.85), 0 10px 34px rgba(0,0,0,0.9), 0 0 12px rgba(0,0,0,0.8)', WebkitTextStroke: '3px rgba(0,0,0,0.55)'}}>
             {txt}
           </div>
         );

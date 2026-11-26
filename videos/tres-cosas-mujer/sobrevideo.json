@@ -1,0 +1,115 @@
+{
+ "corte": 67.7,
+ "sync": true,
+ "tempo": 1.15,
+ "cola": 1.0,
+ "portada": 1,
+ "firma": "Fatima Andalusi",
+ "vol": 0.14,
+ "duck": 0.02,
+ "duckRatio": 8,
+ "claves": [
+  "date",
+  "workshop",
+  "حالك",
+  "جديدة",
+  "كامل",
+  "مسؤولة",
+  "مساحة",
+  "فرص",
+  "أولاد",
+  "تلفونك"
+ ],
+ "nombre": {
+  "ar": "تلات أشياء بنصح كل امرأة في العالم تعملهم بأسرع وقت قبل ما تخلص السنة.",
+  "es": "Tres cosas que aconsejo a toda mujer del mundo: hazlas cuanto antes, antes de que acabe el año.",
+  "t": 0
+ },
+ "bloques": [
+  {
+   "ar": [
+    "وحتى لو كنتي متزوجة أو عندك أولاد."
+   ],
+   "es": "Aunque estés casada o tengas hijos.",
+   "t": 0
+  },
+  {
+   "ar": [
+    "أول إشي، اطلعي date مع حالك. اعزمي حالك على مطعم بتحبيه. اطلبي لك أكلة هيكا بتحبيها كتير."
+   ],
+   "es": "Primero: una cita contigo misma, en un restaurante que te guste.",
+   "t": 0
+  },
+  {
+   "ar": [
+    "اقعدي مع حالك بدون ما تمسكي تلفونك. تأملي، شوفي الأشياء الحلوة بالحياة. استمتعي بوقتك بدون ما يكون فيه أي حدا جنبك."
+   ],
+   "es": "Siéntate sin móvil, contempla lo bonito de la vida y disfruta sin nadie al lado.",
+   "t": 0
+  },
+  {
+   "ar": [
+    "تاني إشي، اعملي تجربة جديدة بدون ما تستني حدا يكون معاكي."
+   ],
+   "es": "Lo segundo: haz algo nuevo sin esperar a que nadie te acompañe.",
+   "t": 0
+  },
+  {
+   "ar": [
+    "روحي لك على رحلة قصيرة. سجلي لك بـ workshop. جربي إشي ما جربتيه من قبل."
+   ],
+   "es": "Haz un viaje corto, apúntate a un taller, prueba algo que nunca hayas probado.",
+   "t": 0
+  },
+  {
+   "ar": [
+    "كتير مرات بنأجل الأشياء اللي بنحبها لأنه ما بنلاقي حدا يروح معنا."
+   ],
+   "es": "Aplazamos lo que amamos porque no hay nadie que venga con nosotras.",
+   "t": 0
+  },
+  {
+   "ar": [
+    "بس تخيلي كل مرة بدك تعمل إشي جديد، لازم تستني حدا يفضى عشان يجي معاكي. قديش عم بتضيعي فرص بحياتك."
+   ],
+   "es": "¿Esperar a que alguien se libere? ¡Cuántas oportunidades pierdes!",
+   "t": 0
+  },
+  {
+   "ar": [
+    "تالت إشي، خدي يوم كامل بدون ما تكوني فيه مسؤولة عن أي حدا."
+   ],
+   "es": "Lo tercero: toma un día entero sin ser responsable de nadie.",
+   "t": 0
+  },
+  {
+   "ar": [
+    "بدون طبخ، بدون ترتيب، بدون ما تكوني الشخص اللي مسؤول عن كل تفصيلة بالحياة."
+   ],
+   "es": "Sin cocinar, sin ordenar, sin ser la responsable de cada detalle de la vida.",
+   "t": 0
+  },
+  {
+   "ar": [
+    "رتبي مسؤولياتك مع شريك حياتك، مع زوجك، وخدي هاليوم إلك."
+   ],
+   "es": "Organiza tus responsabilidades con tu pareja, con tu marido, y toma ese día para ti.",
+   "t": 0
+  },
+  {
+   "ar": [
+    "ما بدنا إياكي تهربي من الحياة، لأ. بس بدنا إياكي تعطي حالك مساحة تعيشي فيها بعيد عن الأدوار والمسؤوليات اللي عليكي كل يوم."
+   ],
+   "es": "No huyas de la vida: date un espacio lejos de tus roles y responsabilidades.",
+   "t": 0
+  }
+ ],
+ "diseno": {
+  "nombreTop": 1110,
+  "bloquesTop": 190,
+  "tam": 66,
+  "uno": true,
+  "velo": 0.0,
+  "palabras": true
+ }
+}
